@@ -1,5 +1,5 @@
 # adzercms/contracts
 
-Interfaces, module kinds and events that AdzerCMS modules build on
+Interfaces, module kinds and events for AdzerCMS modules
 
 Read-only package repository: changes go to the monorepository https://github.com/adzercms/adzercms.
