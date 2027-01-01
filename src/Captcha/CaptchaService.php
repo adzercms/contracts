@@ -12,6 +12,10 @@ interface CaptchaService extends Switchable
 
     public function api(): string;
 
+    // ACMS-CORE-1405
+    /** @return non-empty-list<Size> */
+    public function sizes(): array;
+
     /** @return list<string> */
     public function origins(): array;
 
